@@ -1,0 +1,1 @@
+import React from 'react'; export default function Home(){ return (<div><h1>LAKSHYA.AI</h1><p>AI Job Recommendation Platform — demo</p></div>); }
